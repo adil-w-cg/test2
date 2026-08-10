@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Ssaid/Desktop/laravel projects/pdi/public/assets/js/**)"
+    ]
+  }
+}
